@@ -1,0 +1,1 @@
+{"uuid": "01780196-50ad-414f-895b-74a6322852f0", "children": ["10709e19-5229-47a1-bb33-deaf3f8eb060"], "befores": [{"name": "weather_data", "status": "passed", "start": 1783391515974, "stop": 1783391515974}], "afters": [{"name": "weather_data::<lambda>", "start": 1783391516303}], "start": 1783391515974, "stop": 1783391516303}

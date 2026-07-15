@@ -1,0 +1,8 @@
+# 接口测试数据
+urls_data:
+  - url: "https://www.baidu.com"
+    expected_code: 200
+  - url: "https://www.12306.cn"
+    expected_code: 200
+  - url: "https://invalid-url-test.com"
+    expected_code: 404
